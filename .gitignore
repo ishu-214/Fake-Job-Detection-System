@@ -1,0 +1,23 @@
+# Dependencies & Virtual Environments
+node_modules/
+ml-service/venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Environment Secrets
+backend/.env
+.env
+*.local
+
+# Build Outputs
+frontend/dist/
+build/
+
+# Large Raw Dataset (re-downloadable via `python ml-service/download_dataset.py`)
+ml-service/data/*.csv
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+.vscode/
